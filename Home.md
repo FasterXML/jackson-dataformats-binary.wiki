@@ -8,11 +8,12 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
-* 2.9 (pr1)
-    * [Avro](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/avro/2.9.pr1/)
-    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.9.pr1/)
-    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.9.pr1/)
-    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.9.pr1/)
+* 2.9
+    * [Avro](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/avro/2.9/)
+    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.9/)
+    * [Ion](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/ion/2.9/)
+    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.9/)
+    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.9/)
 
 ## Artifacts
 
@@ -22,7 +23,8 @@ Most commonly artifacts are accessed using Maven, via Maven 2 repositories.
 * Artifact ids:
     * `jackson-dataformat-avro`
     * `jackson-dataformat-cbor`
+    * `jackson-dataformat-ion`
     * `jackson-dataformat-protobuf`
     * `jackson-dataformat-smile`
 
-New releases are done using [[Sonatype Maven repository | http://oss.sonatype.org/index.html]], from which they are automatically copied (with an hour of delay) to the [[Central Maven repository | http://repo1.maven.org/]].
+New releases are done using [Sonatype Maven repository](http://oss.sonatype.org/index.html), from which they are automatically copied (with an hour of delay) to the [Central Maven repository](http://repo1.maven.org/).
