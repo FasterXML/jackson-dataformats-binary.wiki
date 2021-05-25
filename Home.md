@@ -10,29 +10,29 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 * 2.12
     * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.12/)
-    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.12/)
-    * [Ion](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/ion/2.12/)
-    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.12/)
-    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.12/)
+    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.12/)
+    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.12/)
+    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.12/)
+    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.12/)
 
 * 2.11
-    * [Avro](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/avro/2.11/)
-    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.11/)
-    * [Ion](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/ion/2.11/)
-    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.11/)
-    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.11/)
+    * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.11/)
+    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.11/)
+    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.11/)
+    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.11/)
+    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.11/)
 * 2.10
-    * [Avro](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/avro/2.10/)
-    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.10/)
-    * [Ion](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/ion/2.10/)
-    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.10/)
-    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.10/)
+    * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.10/)
+    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.10/)
+    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.10/)
+    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.10/)
+    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.10/)
 * 2.9
-    * [Avro](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/avro/2.9/)
-    * [CBOR](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/cbor/2.9/)
-    * [Ion](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/ion/2.9/)
-    * [Protobuf](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/protobuf/2.9/)
-    * [Smile](http://FasterXML.github.com/jackson-dataformats-binary/javadoc/smile/2.9/)
+    * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.9/)
+    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.9/)
+    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.9/)
+    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.9/)
+    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.9/)
 
 ## Artifacts
 
