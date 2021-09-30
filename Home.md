@@ -8,13 +8,18 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* 2.13
+    * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.13/)
+    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.13/)
+    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.13/)
+    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.13/)
+    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.13/)
 * 2.12
     * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.12/)
     * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.12/)
     * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.12/)
     * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.12/)
     * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.12/)
-
 * 2.11
     * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.11/)
     * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.11/)
@@ -27,12 +32,6 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
     * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.10/)
     * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.10/)
     * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.10/)
-* 2.9
-    * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.9/)
-    * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.9/)
-    * [Ion](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/ion/2.9/)
-    * [Protobuf](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/protobuf/2.9/)
-    * [Smile](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/smile/2.9/)
 
 ## Artifacts
 
