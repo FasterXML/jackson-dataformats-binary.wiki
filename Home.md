@@ -8,6 +8,15 @@ All modules are licensed under [Apache License, Version 2.0](https://www.apache.
 
 ### Javadocs
 
+* [Avro](https://javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-avro)
+* [CBOR](https://javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-cbor)
+* [Ion](https://javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-ion)
+* [Protobuf](https://javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-protobuf)
+* [Smile](https://javadoc.io/doc/com.fasterxml.jackson.dataformat/jackson-dataformat-smile)
+
+
+#### Legacy
+
 * 2.14
     * [Avro](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/avro/2.14/)
     * [CBOR](http://FasterXML.github.io/jackson-dataformats-binary/javadoc/cbor/2.14/)
